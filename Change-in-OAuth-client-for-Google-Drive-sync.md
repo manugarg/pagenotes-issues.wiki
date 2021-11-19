@@ -4,4 +4,4 @@ We need an OAuth client for Google Drive sync. This client doesn't have any acce
 
 ## Solution
 
-I've already created a new project and new OAuth client, however, to make a switch to the new client you'll have to clear the existing setup ("Stop Syncing" in options), and set it up again ("Setup Sync" in options).
+I've already created a new project and a new OAuth client, however, to make a switch to the new client you'll have to clear the existing setup ("Stop Syncing" in options), and set it up again ("Setup Sync" in options).
